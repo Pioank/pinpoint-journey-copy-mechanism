@@ -1,5 +1,7 @@
 # Automating the Amazon Pinpoint Journey copying
 
+[Original project at AWS Samples](https://github.com/aws-samples/communication-developer-services-reference-architectures/tree/master/cloudformation/Pinpoint_Journey_Copy_Mechanism)
+
 ## Description
 
 Amazon Pinpoint Campaigns, Journeys and Segments are Project specific resources and cannot be copied between Projects. This can become a blocker when Amazon Pinpoint is used from multiple teams who would like to share existing resources or when migrating between projects or AWS Regions. 
